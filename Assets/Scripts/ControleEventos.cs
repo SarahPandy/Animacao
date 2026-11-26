@@ -17,7 +17,7 @@ public class ControleEventos : MonoBehaviour
     public void OnWalk(InputValue value)
     {
         inputMovimento = value.Get<Vector2>();
-        Debug.Log("Esta andando:" + inputMovimento);
+        //Debug.Log("Esta andando:" + inputMovimento);
 
     }
 
@@ -26,7 +26,7 @@ public class ControleEventos : MonoBehaviour
         if (value.isPressed && animator != null)
         {
             animator.SetTrigger("Kick");
-            Debug.Log("Ataque com Mouse");
+            //Debug.Log("Ataque com Mouse");
         }
     }
 
@@ -35,7 +35,7 @@ public class ControleEventos : MonoBehaviour
     {
         // value.isPressed é TRUE quando aperta, e FALSE quando solta
         estaCorrendo = value.isPressed;
-        Debug.Log("Esta correndo: " + estaCorrendo);
+        //Debug.Log("Esta correndo: " + estaCorrendo);
     }
 
     private void Update()
